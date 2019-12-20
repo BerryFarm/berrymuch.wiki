@@ -1,5 +1,3 @@
-# Porting tips
-
 Porting software to the BlackBerry QNX is a fun, at least that's what we think.
 
 1. Expect that the first build of your beloved POSIX-compatible program will fail
