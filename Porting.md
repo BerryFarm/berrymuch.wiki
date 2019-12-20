@@ -1,5 +1,23 @@
 Porting software to the BlackBerry QNX is a fun, at least that's what we think.
 
+## Workflow
+1. Copy an existing port directory to a new one
+  ```
+  cd ports
+  cp -R curl myport
+  cd myport
+  ```
+2. Adjust and run `./build.sh`
+3. Needs to patch an error out?
+  ```
+  mkdir patches
+  cd ../../work/myport-1.2.3
+  cp offending.c offending.c.orig
+  diff -u offending.c.orig offending.c > ../../ports/myport/patches/offending.c.patch
+  ```
+4. Go back to the port directory and re-run `./build.sh`, et voila!
+
+## Tips
 1. Expect that the first build of your beloved POSIX-compatible program will fail
   * Embrace it, this is a cool opportunity to learn something new
 3. Use the source, Luke. See how the other [Berrymuch ports](https://github.com/berryamin/berrymuch/tree/master/ports) work and the patches they bring.
