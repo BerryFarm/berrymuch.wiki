@@ -15,8 +15,12 @@ Day changed to 21 Dec 2019
 
 bash-5.0$ find /pps -type f 2> /dev/null | tee /var/tmp/pps | wc -l
 1041
-bash-5.0$ for f in $(cat /var/tmp/pps); do touch $f 2> /dev/null || echo pps file $f is rw; done | tee /var/tmp/pps-rw | wc -l
+bash-5.0$ for f in $(cat /var/tmp/pps);
+do 
+ touch $f 2> /dev/null || echo pps file $f is rw;
+done | tee /var/tmp/pps-rw | wc -l
 1007
+
 bash-5.0$ uname -a
 QNX Silver10 8.0.0 2018/02/21-10:54:19EST MSM8974AA_ES1.1_PVS7SB1_WINDERMERE4ROW_Rev:05 armle
 </pre>
