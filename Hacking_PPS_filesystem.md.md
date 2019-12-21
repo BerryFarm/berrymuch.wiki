@@ -17,9 +17,13 @@ bash-5.0$ find /pps -type f 2> /dev/null | tee /var/tmp/pps | wc -l
 1041
 bash-5.0$ for f in $(cat /var/tmp/pps);
 do 
- touch $f 2> /dev/null || echo pps file $f is rw;
+ touch $f 2> /dev/null && echo pps file $f is rw;
 done | tee /var/tmp/pps-rw | wc -l
-1007
+34
+
+21:44 <@berryamin> not much .. but maybe the QNX PPS Service has access to these files.
+21:44 <@berryamin> and might delegate some rights to us ?
+21:44 <@berryamin> http://www.qnx.com/developers/docs/6.5.0/index.jsp?topic=%2Fcom.qnx.doc.neutrino_pps%2Fpps.html
 
 bash-5.0$ uname -a
 QNX Silver10 8.0.0 2018/02/21-10:54:19EST MSM8974AA_ES1.1_PVS7SB1_WINDERMERE4ROW_Rev:05 armle
