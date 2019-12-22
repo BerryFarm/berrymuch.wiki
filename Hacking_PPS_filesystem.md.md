@@ -1,3 +1,5 @@
+[/var/tmp/pps-rw](https://github.com/berryamin/berrymuch/wiki/PPS_RW_FILES)
+
 <pre>
 22:53 < esad> I was wondering if there are lower level apis to disable backlight on the keyboard for example
 22:53 < esad> or change screen white balance
@@ -19,7 +21,7 @@ bash-5.0$ for f in $(cat /var/tmp/pps);
 do 
  touch $f 2> /dev/null && echo pps file $f is rw;
 done | tee /var/tmp/pps-rw | wc -l
-34
+
 
 21:44 <@berryamin> not much .. but maybe the QNX PPS Service has access to these files.
 21:44 <@berryamin> and might delegate some rights to us ?
