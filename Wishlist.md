@@ -8,3 +8,4 @@
 - [pimutils](https://github.com/pimutils) - khal, khard, vdirsyncer
   - All require Python 3.4+
 - [calcurse](http://calcurse.org/)
+- Tor
