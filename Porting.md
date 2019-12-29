@@ -1,4 +1,4 @@
-Porting software to the BlackBerry QNX is a fun, at least that's what we think.
+Porting software to the BlackBerry QNX is fun, at least that's what we think.
 
 ## Workflow
 1. Copy an existing port directory to a new one
