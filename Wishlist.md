@@ -9,3 +9,4 @@
   - All require Python 3.4+
 - [calcurse](http://calcurse.org/)
 - Tor
+- CouchDB
