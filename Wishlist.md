@@ -1,5 +1,5 @@
 - Audio player
-  * cmus
+  * cmus (needs updated gcc, see build.sh)
   * mplayer
   * mpd
 - weechat
