@@ -2,6 +2,7 @@
   * cmus (needs updated gcc, see build.sh)
   * mplayer
   * mpd
+  * one podcast fetcher / player
 - weechat
 - newsbeuter or newsboat
 - Python 3.4+
