@@ -11,3 +11,4 @@
 - [calcurse](http://calcurse.org/)
 - Tor
 - CouchDB
+- git-annex (file dedup/sync)
