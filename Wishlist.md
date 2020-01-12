@@ -10,6 +10,4 @@
   - All require Python 3.4+
 - [calcurse](http://calcurse.org/)
 - Tor
-- GHC (Haskell, pre-requisite for git-annex)
 - CouchDB
-- git-annex (file dedup/sync)
