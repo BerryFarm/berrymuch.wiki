@@ -17,10 +17,16 @@ Day changed to 21 Dec 2019
 
 bash-5.0$ find /pps -type f 2> /dev/null | tee /var/tmp/pps | wc -l
 1041
-bash-5.0$ for f in $(cat /var/tmp/pps);
+
+for f in $(cat /var/tmp/pps);
 do 
- touch $f 2> /dev/null && echo pps file $f is rw;
+ touch $f 2> /dev/null && echo $f;
 done | tee /var/tmp/pps-rw | wc -l
+
+for f in $(cat /var/tmp/pps);
+do 
+ cat $f 2>&1 > /dev/null && echo $f;
+done | tee /var/tmp/pps-ro | wc -l
 
 
 21:44 <@berryamin> not much .. but maybe the QNX PPS Service has access to these files.
