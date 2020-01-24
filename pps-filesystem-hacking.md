@@ -25,7 +25,7 @@ done | tee /var/tmp/pps-rw | wc -l
 
 for f in $(cat /var/tmp/pps);
 do 
- cat $f 2>&1 > /dev/null && echo $f;
+ cat $f > /dev/null 2>&1 && echo $f;
 done | tee /var/tmp/pps-ro | wc -l
 
 
