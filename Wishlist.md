@@ -14,3 +14,5 @@
 - [calcurse](http://calcurse.org/)
 - Tor
 - CouchDB
+- [nnn](https://github.com/jarun/nnn) file manager
+- [memo](https://www.nrosvall.name/memo/) note taker
