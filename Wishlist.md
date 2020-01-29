@@ -2,9 +2,12 @@
   * cmus (needs updated gcc, see build.sh)
   * mplayer
   * mpd
-  * one podcast fetcher / player
-- weechat
-- newsbeuter or newsboat
+- Podcast fetcher / player
+- weechat (with plugins)
+- News reader
+  * [snownews](https://github.com/kouya/snownews) - needs GCC5, OpenSSL 1.1
+  * newsbeuter
+  * newsboat - needs Rust
 - Python 3.4+
 - [pimutils](https://github.com/pimutils) - khal, khard, vdirsyncer
   - All require Python 3.4+
