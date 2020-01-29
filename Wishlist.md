@@ -16,3 +16,4 @@
 - CouchDB
 - [nnn](https://github.com/jarun/nnn) file manager
 - [memo](https://www.nrosvall.name/memo/) note taker
+- [json-yaml](https://github.com/sjmulder/json-yaml) converter
