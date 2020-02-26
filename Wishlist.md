@@ -16,6 +16,8 @@
 
 - Languages
   * Python 3.4+
+  * Haskell
+  * Ocaml
 
 - [pimutils](https://github.com/pimutils) - khal, khard, vdirsyncer
   - All require Python 3.4+
