@@ -4,6 +4,7 @@
   * Weechat multi protocol chat engine (with plugins)
 
 - Audio player
+  * https://github.com/berryamin/audioplayer (sdl1.2, curl, pthreads, ffmpeg)
   * cmus (needs updated gcc, see build.sh)
   * mplayer
   * mpd
