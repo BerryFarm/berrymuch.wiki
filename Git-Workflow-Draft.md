@@ -1,3 +1,4 @@
+<pre>
 kalou@shinwey:~/berrymuch/work/autossh-1.4g$ git init .
 Initialized empty Git repository in /Big/berrymuch/work/autossh-1.4g/.git/
 
@@ -45,5 +46,5 @@ Changes not staged for commit:
 
 kalou@shinwey:~/berrymuch/work/autossh-1.4g$ git diff autossh.c > ~/berrymuch/ports-wip/autossh/patches/autossh-syslog-h-location.patch
 
-
+</pre>
 
