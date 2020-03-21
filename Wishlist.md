@@ -23,7 +23,6 @@
 
 - [pimutils](https://github.com/pimutils) - khal, khard, vdirsyncer
   - All require Python 3.4+
-- [calcurse](http://calcurse.org/)
 - CouchDB
 - [nnn](https://github.com/jarun/nnn) file manager
 - [memo](https://www.nrosvall.name/memo/) note taker
