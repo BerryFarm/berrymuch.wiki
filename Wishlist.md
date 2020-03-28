@@ -2,6 +2,7 @@
   * Tor
   * WireGuard
   * Weechat multi protocol chat engine (with plugins)
+  * tgcli (https://github.com/kenorb-contrib/tg) (needs lua)
   * ncTelegram (ncurses based Telegram client with Python)
 
 
