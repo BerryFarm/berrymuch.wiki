@@ -2,6 +2,8 @@
   * Tor
   * WireGuard
   * Weechat multi protocol chat engine (with plugins)
+  * ncTelegram (ncurses based Telegram client with Python)
+
 
 - Audio / Video
   * https://github.com/berryamin/audioplayer (sdl1.2, curl, pthreads, ffmpeg)
