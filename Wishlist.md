@@ -21,6 +21,7 @@
   * newsboat - needs Rust
 
 - Languages
+  * Fortran (needed for cmake)
   * Python 3.4+
   * Haskell
   * Ocaml
