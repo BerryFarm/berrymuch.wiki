@@ -14,6 +14,7 @@
   * mpd
   * <select a "Podcast fetcher / player">
   * ffmpeg
+  * gstreamer audio sink for qnx (siraj/gstaudiosinkqnx, needs glib, gstreamer)
 
 - News reader
   * [snownews](https://github.com/kouya/snownews) - needs GCC5, OpenSSL 1.1
