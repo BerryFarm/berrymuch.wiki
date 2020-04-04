@@ -28,6 +28,9 @@ Latest commit on 29 May 2019
 * https://github.com/gremwell/bbpentesting
 GPLv3 - Latest commit on 4 Jul 2018
 
+* https://github.com/doctorrokter/ya_disk
+<unknown> - Latest commit on 2 Jul 2017
+
 * https://github.com/jnlon/ViBrowserBB10
 The Unlicense - Latest commit on 16 Apr 2017
 
