@@ -1,5 +1,4 @@
 - Network 
-  * Syncthing
   * Tor
   * WireGuard
   * Weechat multi protocol chat engine (with plugins)
