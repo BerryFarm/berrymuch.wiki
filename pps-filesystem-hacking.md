@@ -1,6 +1,12 @@
 [/var/tmp/pps-rw](https://github.com/berryamin/berrymuch/wiki/PPS_RW_FILES)
 
 <pre>
+I. Rubel
+/pps/system/BattMgr/status
+Found yesterday. One can obtain all the information about the battery condition: charge, health, etc.
+</pre>
+
+<pre>
 22:53 < esad> I was wondering if there are lower level apis to disable backlight on the keyboard for example
 22:53 < esad> or change screen white balance
 
