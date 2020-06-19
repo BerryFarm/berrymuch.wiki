@@ -32,3 +32,8 @@
 - [nnn](https://github.com/jarun/nnn) file manager
 - [memo](https://www.nrosvall.name/memo/) note taker
 - [json-yaml](https://github.com/sjmulder/json-yaml) converter
+
+- Timewarrior (C++, needs a more recent gcc, at least 4.8+)
+- Syncthing (needs golang)
+- Package manager, maybe apt or pkgsrc.
+
