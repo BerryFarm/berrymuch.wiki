@@ -36,4 +36,4 @@
 - Timewarrior (C++, needs a more recent gcc, at least 4.8+)
 - Syncthing (needs golang)
 - Package manager, maybe apt or pkgsrc.
-
+- GNU [nano](https://github.com/ardangelo/nano-jump-mode/releases/tag/v2.8.5-jump-1) customized for bb10
