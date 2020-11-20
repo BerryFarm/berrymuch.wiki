@@ -1,3 +1,7 @@
+- Misc
+  * cal
+  * wdiff
+
 - Network 
   * Tor
   * WireGuard
