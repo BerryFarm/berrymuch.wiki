@@ -1,5 +1,6 @@
 - Misc
   * wdiff
+  * nbsdgames (https://github.com/abakh/nbsdgames)
 
 - Network 
   * Tor
