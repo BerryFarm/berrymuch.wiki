@@ -14,7 +14,7 @@
 - Audio / Video
   * https://github.com/berryamin/audioplayer (sdl1.2, curl, pthreads, ffmpeg)
   * cmus (needs updated gcc, see build.sh)
-  * mplayer
+  * mplayer / mpv
   * mpd
   * <select a "Podcast fetcher / player">
   * gstreamer audio sink for qnx (siraj/gstaudiosinkqnx, needs glib, gstreamer)
