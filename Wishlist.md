@@ -1,6 +1,7 @@
 - Misc
   * wdiff
   * nbsdgames (https://github.com/abakh/nbsdgames)
+  * ledger-cli (https://www.ledger-cli.org)
 
 - Network 
   * Tor
