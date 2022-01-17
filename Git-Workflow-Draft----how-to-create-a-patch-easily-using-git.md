@@ -1,3 +1,7 @@
+This page describe how to prepare a patch for inclusion in the berrymuch/ ports system.
+
+Git will be used to take a picture of the initial source tree, then generate the patch once modifications have been done.
+
 <pre>
 kalou@shinwey:~/berrymuch/work/autossh-1.4g$ git init .
 Initialized empty Git repository in /Big/berrymuch/work/autossh-1.4g/.git/
