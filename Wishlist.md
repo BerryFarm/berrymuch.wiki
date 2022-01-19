@@ -1,4 +1,5 @@
 - Misc
+  * 7zip
   * wdiff
   * ledger-cli (https://www.ledger-cli.org)
 
