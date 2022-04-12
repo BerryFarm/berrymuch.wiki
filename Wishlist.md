@@ -2,6 +2,7 @@
   * 7zip
   * wdiff
   * ledger-cli (https://www.ledger-cli.org)
+  * sipcalc, cli subnet calculator (https://jasonmurray.org/posts/2020/sipcalc)
 
 - Network 
   * Tor
