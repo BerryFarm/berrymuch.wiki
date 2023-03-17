@@ -1,4 +1,4 @@
-RW files below /dev: (got them using touch $file 2> /dev/null && echo $file)
+RW files using Term48 (not full privileges. With Term49 many more files might be accessible rw) below /dev: (got them using touch $file 2> /dev/null && echo $file)
 
 <pre>
 /dev/console
