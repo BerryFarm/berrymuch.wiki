@@ -18,4 +18,8 @@ Syncthing
 * [on Android 4.x](
   https://forum.syncthing.net/t/cant-get-binary-to-work-on-android-4-4-4/12552/6
 )
+* [on bb10 via cmdline](
+  https://github.com/syncthing/syncthing/issues/1785
+)
+
 
