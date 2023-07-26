@@ -31,6 +31,7 @@
   * Python 3.4+
   * Haskell
   * Ocaml
+  * gcc with C++17 support (taskwarrior >= 2.5.3)
 
 - [pimutils](https://github.com/pimutils) - khal, khard, vdirsyncer
   - All require Python 3.4+
