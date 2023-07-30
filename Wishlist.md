@@ -11,6 +11,7 @@
   * tgcli (https://github.com/kenorb-contrib/tg) (needs lua)
   * ncTelegram (ncurses based Telegram client with Python)
   * multicast DNS client (avahi ?)
+  * libp2p
 
 
 - Audio / Video
