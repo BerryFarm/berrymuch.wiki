@@ -18,3 +18,15 @@ Usefull links:
 ### BB10 / PlayBook App Manager
 * https://github.com/zhetengbiji/bb10-app-manager
 
+### Trumpet Tiger's BlackBerry archive:
+
+BARs: https://mega.nz/folder/5lojEYRD#MZoRbP8nND3XUEBuFfLerw
+
+Known Working APKs: https://mega.nz/folder/8hRzBIAC#8ZduF6dCiByvL_d35LRmig
+
+Playbook https://mega.nz/folder/F5YAQICB#Nmdno3rHokJGdQSC2LdF_w
+
+### Vaskas' archive:
+
+### BB10 and Playbook: https://mega.nz/folder/yXpAiTQD
+
