@@ -1,4 +1,4 @@
-Listening to a WAV file through bb10 terminal (tested with Term48)
+### Listening to a WAV file through bb10 terminal (tested with Term48)
 
 <pre>
 
@@ -20,3 +20,10 @@ Buffer(1) linked with source(1).
 
 </pre>
 
+### Change the volume level.
+
+</pre>
+echo 'msg::set_output_level\nid::1\ndat:json:{"name":"headset", "level":75}' >> /pps/services/audio/control
+
+echo 'msg::set_output_level\nid::1\ndat:json:{"name":"speaker", "level":75}' >> /pps/services/audio/control
+</pre>
