@@ -1,6 +1,11 @@
 ### PPS: Persistent Publish Subscribe 
 
+Persistent Publish/Subscribe (PPS) is a resource manager that takes control of part of the file namespace to make information available to interested processes:
+
+A process that has the information (the publisher) opens a path in the PPS part of the namespace.
+Processes that are interested in the information (the subscribers) sign up for it by opening the same path and waiting for updates to it. Subscribers read() the information as if it were in a file.
 The PPS system stores the information in memory, and saves it in files to make the information persistent across reboots.
+
 For more information, see the PPS Developer's Guide in the online documentation.
 
 [/var/tmp/pps-rw](https://github.com/berryamin/berrymuch/wiki/PPS_RW_FILES)
