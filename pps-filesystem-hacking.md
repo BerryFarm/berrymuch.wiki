@@ -1,3 +1,8 @@
+### PPS: Persistent Publish Subscribe 
+
+The PPS system stores the information in memory, and saves it in files to make the information persistent across reboots.
+For more information, see the PPS Developer's Guide in the online documentation.
+
 [/var/tmp/pps-rw](https://github.com/berryamin/berrymuch/wiki/PPS_RW_FILES)
 
 <pre>
