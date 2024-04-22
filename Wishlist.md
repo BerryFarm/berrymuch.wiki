@@ -7,6 +7,7 @@
 - Network 
   * Tor
   * WireGuard
+  * Discord TUI (https://github.com/mcxiv/10cord)
   * Weechat multi protocol chat engine (with plugins)
   * tgcli (https://github.com/kenorb-contrib/tg) (needs lua)
   * ncTelegram (ncurses based Telegram client with Python)
