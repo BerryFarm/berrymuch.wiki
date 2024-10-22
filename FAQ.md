@@ -13,7 +13,7 @@ So basically you only have to import the cacert.pem and then go to settings > Se
 Usefull links:
 
 ### BBSTORE - .bar and .apk software for bb10
-* https://bbstore.vercel.app
+* https://bbstore.vercel.app (not maintained anymore, code source available at https://github.com/qnxdev/bbstore. Forks might appear soon)
 
 ### BB10 / PlayBook App Manager
 * https://github.com/zhetengbiji/bb10-app-manager
